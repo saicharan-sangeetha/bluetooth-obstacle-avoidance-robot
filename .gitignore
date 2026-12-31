@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+build/
+out/
+.vscode/
+.DS_Store
+.env
+.pio/
+*.hex
+*.elf
+*.bin
