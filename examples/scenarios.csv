@@ -1,0 +1,8 @@
+mode,blocked,command,expected
+auto,no,,forward
+auto,yes,,turn
+manual,yes,left,left
+manual,no,,stop
+manual,no,right,right
+auto,unknown,,stop
+auto,no,left,forward
